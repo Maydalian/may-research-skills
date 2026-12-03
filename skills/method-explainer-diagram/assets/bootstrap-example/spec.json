@@ -1,0 +1,70 @@
+{
+  "title": "Bootstrap：通过重复重抽样，了解估计有多不稳定",
+  "subtitle": "原始样本 → 重抽样 → 重复统计量 → 百分位区间",
+  "stages": [
+    {
+      "title": "准备原始样本",
+      "diagram": "01-observed-sample.svg",
+      "method": "以已观测的独立样本，构建经验分布，作为反复抽样的参考。图中每个圆点是一份样本。",
+      "operations": [
+        "选样本",
+        "整理数据",
+        "定统计量"
+      ]
+    },
+    {
+      "title": "有放回地重抽样",
+      "diagram": "02-resample.svg",
+      "method": "每次从原样本中有放回地抽取相同数量的观测，因此有些观测会重复，有些可能未被抽到。",
+      "operations": [
+        "随机抽取",
+        "放回继续抽",
+        "保持样本量"
+      ]
+    },
+    {
+      "title": "反复计算统计量",
+      "diagram": "03-statistic.svg",
+      "method": "对每一组重抽样数据计算同一个统计量。重复后得到统计量的重抽样分布，用来描述估计的波动。",
+      "operations": [
+        "计算统计量",
+        "重复重抽样",
+        "汇总分布"
+      ]
+    },
+    {
+      "title": "读取百分位区间",
+      "diagram": "04-percentile-interval.svg",
+      "method": "本图示范百分位法：取重抽样统计量的两个分位数作为区间端点。区间算法不同，端点的计算也不同。",
+      "operations": [
+        "选置信水平",
+        "读分位数",
+        "形成区间"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "label": "教学示例：百分位法",
+      "start": 1,
+      "end": 4
+    }
+  ],
+  "callout": {
+    "title": "关键解释：重抽样不增加生物学样本数",
+    "lines": [
+      "重复次数表示计算次数，不表示新增受试者或独立实验样本。",
+      "95% 双侧百分位区间取 2.5% 与 97.5% 分位数；该例不代表 BCa 等其他区间算法。",
+      "配对、聚类或时间相关数据须使用相应重抽样单位与策略。"
+    ]
+  },
+  "takeaway": "教学示意：该图解释计算思想，没有对用户数据进行统计分析。",
+  "footnote": "圆点和分布为原理图｜具体区间方法与抽样策略须匹配数据结构",
+  "sources": [
+    {
+      "title": "SciPy bootstrap 官方文档（百分位法）",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html",
+      "checked": "2026-10-28"
+    }
+  ]
+}

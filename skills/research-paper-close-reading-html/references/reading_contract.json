@@ -1,0 +1,81 @@
+{
+  "name": "research-paper-close-reading-html",
+  "version": "1.2",
+  "language": "zh-CN",
+  "portable": true,
+  "source_layers": [
+    "provided_full_text",
+    "figure_legends",
+    "methods",
+    "supplementary_data",
+    "versioned_author_code"
+  ],
+  "default_mode": "objective_analysis",
+  "recommendations": "only_when_explicitly_requested",
+  "result_layout": "original_figure_left_explanation_right_same_unit",
+  "pdf_constraint": "each_main_figure_and_all_subpanel_explanations_on_same_page",
+  "offline_dependencies": [],
+  "validation": [
+    "coverage",
+    "embedded_images",
+    "offline_copy_alone",
+    "viewer",
+    "anchors",
+    "responsive",
+    "source_traceability",
+    "pdf_same_page_if_pdf_delivered",
+    "panel_caption_mapping_and_default_collapse",
+    "thought_and_take_separate_from_evidence_card",
+    "sticky_image_actual_scroll",
+    "320px_and_390px",
+    "print_render_same_page",
+    "prior_report_image_and_text_preservation"
+  ],
+  "interactive_qa": {
+    "offline": "read_record_export",
+    "online": "local_codex_bridge",
+    "context": "selected_text_and_report_sections",
+    "images_sent": false,
+    "optional_browser_storage": true
+  },
+  "figure_reading_unit": {
+    "order": [
+      "thought",
+      "figure_art_and_panel_reading",
+      "take",
+      "evidence_card"
+    ],
+    "panel_caption": {
+      "location": "right_column_after_each_panel_explanation",
+      "element": "details.original-caption",
+      "default": "closed",
+      "source": "verbatim_source_excerpt",
+      "shared_labels": "retain_shared_source_span_and_explicit_coverage",
+      "full_caption": "additional_right_column_details_not_a_replacement"
+    },
+    "desktop": {
+      "image": "sticky_within_figure_unit",
+      "columns": [
+        54,
+        46
+      ],
+      "body_font_px": 18,
+      "max_reading_width_px": 1940
+    },
+    "narrow": "stacked_nonsticky_no_horizontal_overflow",
+    "print": {
+      "button": true,
+      "paper": "A3 landscape",
+      "hide": [
+        "navigation",
+        "qa_widget",
+        "image_viewer",
+        "collapsed_English_captions"
+      ],
+      "image_and_all_Chinese_panels_same_page": true,
+      "verify": "actual_browser_render"
+    }
+  },
+  "reference_baseline": "inspect_actual_reference_HTML_not_only_minimal_template",
+  "static_validator": "scripts/validate_report.py"
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "模板转WPS演示"
+  short_description: "根据用户模板和内容生成可编辑、经WPS验收的PPT"
+  brand_color: "#1F4EB2"
+  default_prompt: "Use $template-to-wps-pptx to analyze my reference template and source materials, show me the page framework first, and build the editable deck after approval."
+policy:
+  allow_implicit_invocation: true

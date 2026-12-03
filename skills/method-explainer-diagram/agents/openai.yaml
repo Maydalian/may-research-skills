@@ -1,0 +1,4 @@
+interface:
+  display_name: "方法学解释示意图"
+  short_description: "从方法资料制作面向外行的原理示意图，统一方法学解释与操作流程，导出清晰PNG。"
+  default_prompt: "使用 $method-explainer-diagram，将提供的方法资料制作成简单易懂的原理示意图，每幅图下先写方法学解释，再列操作流程。"

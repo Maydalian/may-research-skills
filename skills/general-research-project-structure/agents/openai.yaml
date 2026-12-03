@@ -1,0 +1,4 @@
+interface:
+  display_name: "一般科研项目架构"
+  short_description: "建立并维护Input保护、Output分类和可追踪待办的科研项目目录"
+  default_prompt: "Use $general-research-project-structure to inspect, organize, and maintain this research project with typed Output subfolders for scripts, figures, JSON, manuscripts, and Markdown reports."

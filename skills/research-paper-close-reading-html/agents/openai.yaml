@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究型文献精读 · 交互问答"
+  short_description: "可溯源的图文精读 HTML，支持选文提问、追问和记录导出"
+  default_prompt: "使用 $research-paper-close-reading-html 对我提供的论文做研究型精读，生成带提问窗口的单文件 HTML。"

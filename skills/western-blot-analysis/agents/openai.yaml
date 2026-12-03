@@ -1,0 +1,4 @@
+interface:
+  display_name: "Western Blot Analysis"
+  short_description: "WB quantification with PNG review before publication export"
+  default_prompt: "Use $western-blot-analysis to audit and quantify my WB images, create standard PNG figures and a results report, and export publication formats after my review."

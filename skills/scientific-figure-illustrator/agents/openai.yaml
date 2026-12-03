@@ -1,0 +1,6 @@
+interface:
+  display_name: "科研组图固定流程 · Illustrator"
+  short_description: "内置生图审核版式，真实结果在Illustrator组版，交付AI与TIFF"
+  default_prompt: "使用 $scientific-figure-illustrator 完成我的作图流程：内置生图审核版式，用真实结果在Illustrator制作并核验，交付可编辑AI和相应TIFF；已有母版则从当前版本继续。"
+policy:
+  allow_implicit_invocation: true

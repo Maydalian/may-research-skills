@@ -1,0 +1,4 @@
+interface:
+  display_name: "临时多功能文件夹架构"
+  short_description: "用于日常调研、统计、文稿和临时任务的多主题工作区组织与维护"
+  default_prompt: "使用 $temporary-multifunction-workspace 检查并整理当前日常调研与统计文件夹，保护原始材料、修复路径并更新进度。"

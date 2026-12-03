@@ -1,0 +1,4 @@
+interface:
+  display_name: "qPCR Analysis"
+  short_description: "Plan-first qPCR analysis with PNG and report delivery"
+  default_prompt: "Use $qpcr-analysis to audit my qPCR data, propose a plan for approval, then initially deliver PNG figures and a results report styled for my project."

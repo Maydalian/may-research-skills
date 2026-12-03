@@ -1,0 +1,4 @@
+interface:
+  display_name: "Final Advanced Volcano Plot"
+  short_description: "Reproduce the approved advanced SCI volcano-plot style"
+  default_prompt: "Use $final-advanced-volcano-plot to create the approved final volcano plots from treatment-versus-control Excel tables."

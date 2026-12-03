@@ -1,0 +1,138 @@
+{
+  "version": "V2",
+  "modules": {
+    "literature": "文献检索与证据核查",
+    "analysis": "实验数据分析",
+    "figures": "科研绘图与组图",
+    "writing": "论文写作与汇报",
+    "projects": "项目结构与文件管理"
+  },
+  "skills": [
+    {
+      "id": "S002",
+      "name": "literature-review",
+      "title": "文献检索与综述",
+      "module": "literature",
+      "purpose": "问题或主题 → 可核查的检索与综合结论",
+      "platform_note": "流程与文件组织可移植。Python/R、绘图、PDF、LaTeX、联网检索等依赖按实际任务配置；客户端须支持读取本地技能及相应工具。安装器不自动安装这些依赖。",
+      "source_version": "入口未声明统一版本"
+    },
+    {
+      "id": "S004",
+      "name": "research-paper-close-reading-html",
+      "title": "交互式论文精读",
+      "module": "literature",
+      "purpose": "论文与补充材料 → 中文精读HTML、原图及本地问答窗口",
+      "platform_note": "静态 HTML 阅读可跨平台。交互问答服务器目前调用本机已登录的 Codex CLI；安装到 Claude Code 等客户端不会自动替换问答后端。缺少 Codex 时使用静态阅读，不宣称实时问答可用。",
+      "source_version": "入口未声明统一版本"
+    },
+    {
+      "id": "S015",
+      "name": "nature-ref-verifier",
+      "title": "参考文献核验",
+      "module": "literature",
+      "purpose": "参考文献表或DOI → 多源核验与字段差异报告",
+      "platform_note": "流程与文件组织可移植。Python/R、绘图、PDF、LaTeX、联网检索等依赖按实际任务配置；客户端须支持读取本地技能及相应工具。安装器不自动安装这些依赖。",
+      "source_version": "1.0.0（manifest.yaml）"
+    },
+    {
+      "id": "S003",
+      "name": "qpcr-analysis",
+      "title": "qPCR分析",
+      "module": "analysis",
+      "purpose": "Ct/Cq或相对表达表 → 先审计和审批方案，再分析、PNG与报告",
+      "platform_note": "流程与文件组织可移植。Python/R、绘图、PDF、LaTeX、联网检索等依赖按实际任务配置；客户端须支持读取本地技能及相应工具。安装器不自动安装这些依赖。",
+      "source_version": "入口未声明统一版本"
+    },
+    {
+      "id": "S025",
+      "name": "western-blot-analysis",
+      "title": "Western blot分析",
+      "module": "analysis",
+      "purpose": "条带与曝光序列 → 审计、定量、PNG及结果报告",
+      "platform_note": "流程与文件组织可移植。Python/R、绘图、PDF、LaTeX、联网检索等依赖按实际任务配置；客户端须支持读取本地技能及相应工具。安装器不自动安装这些依赖。",
+      "source_version": "入口未声明统一版本"
+    },
+    {
+      "id": "S005",
+      "name": "final-advanced-volcano-plot",
+      "title": "固定样式高级火山图",
+      "module": "figures",
+      "purpose": "含log2FC、P值、BH-FDR的Excel → 固定风格火山图",
+      "platform_note": "流程与文件组织可移植。Python/R、绘图、PDF、LaTeX、联网检索等依赖按实际任务配置；客户端须支持读取本地技能及相应工具。安装器不自动安装这些依赖。",
+      "source_version": "入口未声明统一版本"
+    },
+    {
+      "id": "S012",
+      "name": "method-explainer-diagram",
+      "title": "方法学通俗图解",
+      "module": "figures",
+      "purpose": "已有方法材料 → 方法解释与操作流程图",
+      "platform_note": "流程与文件组织可移植。Python/R、绘图、PDF、LaTeX、联网检索等依赖按实际任务配置；客户端须支持读取本地技能及相应工具。安装器不自动安装这些依赖。",
+      "source_version": "入口未声明统一版本"
+    },
+    {
+      "id": "S013",
+      "name": "nature-figure",
+      "title": "科研论文图件",
+      "module": "figures",
+      "purpose": "数据、图件任务或明确生图需求 → Python/R图件或AI示意草稿",
+      "platform_note": "流程与文件组织可移植。Python/R、绘图、PDF、LaTeX、联网检索等依赖按实际任务配置；客户端须支持读取本地技能及相应工具。安装器不自动安装这些依赖。",
+      "source_version": "2.1.0（manifest.yaml）"
+    },
+    {
+      "id": "S008",
+      "name": "cell-lct",
+      "title": "Illustrator科研矢量绘制",
+      "module": "figures",
+      "purpose": "科学内容或参照图 → 当前Illustrator文档的可编辑矢量图",
+      "platform_note": "现有 Illustrator 自动操作使用 Windows COM/PowerShell，密钥保护使用 Windows DPAPI。Windows 需要安装并登录 Adobe Illustrator；macOS 可参考 JSX 与流程，但自动控制尚未适配；Linux 不支持此桌面自动流程。外部图像 API 需自行配置，不包含任何密钥。",
+      "source_version": "入口未声明统一版本"
+    },
+    {
+      "id": "S022",
+      "name": "scientific-figure-illustrator",
+      "title": "科研组图AI与TIFF流程",
+      "module": "figures",
+      "purpose": "真实图源与批准布局 → Illustrator可编辑AI与匹配TIFF",
+      "platform_note": "需要客户端图像生成能力与 Adobe Illustrator。Windows/macOS 的实际软件操作取决于客户端提供的控制接口；本包未实现通用桌面控制，Linux 不支持 Adobe Illustrator 原生桌面流程。补充面板 HTML 构建器可跨平台使用，需 Pillow。",
+      "source_version": "V7（SKILL.md）"
+    },
+    {
+      "id": "S014",
+      "name": "nature-polishing",
+      "title": "学术英文润色与排版",
+      "module": "writing",
+      "purpose": "已有中英文稿 → 英文润色、对照报告；或LaTeX排版修正",
+      "platform_note": "流程与文件组织可移植。Python/R、绘图、PDF、LaTeX、联网检索等依赖按实际任务配置；客户端须支持读取本地技能及相应工具。安装器不自动安装这些依赖。",
+      "source_version": "6.1.0（SKILL.md）"
+    },
+    {
+      "id": "S007",
+      "name": "template-to-wps-pptx",
+      "title": "模板式标书答辩PPT",
+      "module": "writing",
+      "purpose": "既有PPT模板与大纲 → WPS演示稿、渲染与版式检查",
+      "platform_note": "完整流程依赖 Windows WPS 演示与 COM/PowerShell。macOS/Linux 可使用 Python 的 PPTX 检查工具，但不支持所附 WPS 自动渲染链；需要另行适配桌面导出。",
+      "source_version": "入口未声明统一版本"
+    },
+    {
+      "id": "S010",
+      "name": "general-research-project-structure",
+      "title": "一般科研项目结构",
+      "module": "projects",
+      "purpose": "科研目录 → Input/Output、来源追溯与PROJECT_PROGRESS",
+      "platform_note": "新增 scripts/project_structure.py 为 Python 标准库跨平台初始化/检查工具；原 PowerShell 脚本保留给 Windows。初始化只新增缺失的 Input、Output 和进度文件，不移动原始数据。",
+      "source_version": "入口未声明统一版本"
+    },
+    {
+      "id": "S006",
+      "name": "temporary-multifunction-workspace",
+      "title": "临时多主题工作区整理",
+      "module": "projects",
+      "purpose": "混合任务目录 → Input/Output归档、映射、索引与进度",
+      "platform_note": "流程与文件组织可移植。Python/R、绘图、PDF、LaTeX、联网检索等依赖按实际任务配置；客户端须支持读取本地技能及相应工具。安装器不自动安装这些依赖。",
+      "source_version": "入口未声明统一版本"
+    }
+  ]
+}
