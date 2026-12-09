@@ -8,3 +8,5 @@
 - 其他个人技能、定制模板和新增安装工具：本次未替作者授予新的统一开源许可。仓库公开用于个人跨设备获取，不表示所有内容均可无限制商业再分发。
 
 引用文章与期刊名称不表示获得期刊背书。具体许可文件随技能复制，见各组件 NOTICE.md、LICENSE 或 UPSTREAM_LICENSE.txt。
+
+Director Academic Lecture的43页模板及代表页面按用户明确授权公开保留；模板与其中科学图版权归各自权利人，未为第三方素材授予新的统一许可。详见[技能来源说明](skills/artifact-template-director-academic-lecture/NOTICE.md)。

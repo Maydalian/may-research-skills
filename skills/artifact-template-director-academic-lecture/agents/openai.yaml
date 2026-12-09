@@ -1,0 +1,7 @@
+interface:
+  display_name: "Director Academic Lecture"
+  short_description: "主任专属学术讲课PPT：模板精确匹配、真实病例与文献原图、逐章审核"
+  icon_large: "./assets/preview.png"
+  default_prompt: "Use $artifact-template-director-academic-lecture 以保留的通用模板、我的ChatGPT思路和Codex文献调研制作主任讲课PPT，先说明讲述逻辑，按指定章节和格式交付。"
+policy:
+  allow_implicit_invocation: true

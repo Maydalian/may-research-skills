@@ -1,10 +1,21 @@
 # May Research Skills
 
-14 个个人科研常用技能，按 5 个功能模块查找，每个技能可独立下载安装。封装版本：**Version V2**。
+15 个个人科研常用技能，按 5 个功能模块查找，每个技能可独立下载安装。封装版本：**Version V3**。
 
 这是整理与定制集合，保留各组件的原作者、版本与许可，不代表全部原创。适用于能读取 `SKILL.md` 的 AI 客户端；安装与实际执行是两回事，桌面软件和网络工具需要在新设备配置。
 
 **先看：[另一台电脑安装指南](docs/INSTALL.md) · [平台与依赖](docs/COMPATIBILITY.md) · [GitHub 页面中文说明](docs/GITHUB.md) · [来源与许可](LICENSE.md)**
+
+## 主任专属讲课PPT
+
+新加入 **Director Academic Lecture（技能Version V2）**。默认使用已保留的43页《排版模板.pptx》，输入ChatGPT思路和Codex文献调研支持，病例可选；保存从内容思路、图文比例、真实文献图、逐章审核到可编辑转换的十类规则。
+
+- [使用说明](docs/DIRECTOR_ACADEMIC_LECTURE.md)
+- [下载单独技能包](https://github.com/Maydalian/may-research-skills/releases/download/V3/artifact-template-director-academic-lecture_V2.zip)
+- [下载完整15技能包](https://github.com/Maydalian/may-research-skills/releases/download/V3/may-research-skills_V3.zip)
+- [Version V3发布与校验清单](https://github.com/Maydalian/may-research-skills/releases/tag/V3)
+
+原Version V2发布保留；其14技能包不含新加入的主任讲课技能。
 
 ## 快速安装
 
@@ -55,6 +66,7 @@ Claude Code 将 `--client codex` 换成 `--client claude-code`。其他客户端
 |---|---|
 | [nature-polishing](skills/nature-polishing/SKILL.md) | 已有中英文稿 → 英文润色、对照报告；或LaTeX排版修正 |
 | [template-to-wps-pptx](skills/template-to-wps-pptx/SKILL.md) | 既有PPT模板与大纲 → WPS演示稿、渲染与版式检查 |
+| [Director Academic Lecture — 主任专属讲课PPT](skills/artifact-template-director-academic-lecture/SKILL.md) | ChatGPT思路＋Codex文献调研＋内置43页通用模板 → 可编辑PPT及按需讲稿 |
 
 ### 项目结构与文件管理
 
@@ -69,7 +81,7 @@ Claude Code 将 `--client codex` 换成 `--client claude-code`。其他客户端
 may-research-skills/
   README.md          首页与技能导航
   install.py         跨平台本地安装器
-  catalog.json       14 个技能与功能模块
+  catalog.json       15 个技能与功能模块
   docs/              安装、平台与 GitHub 使用说明
   skills/
     literature-review/
@@ -82,6 +94,6 @@ may-research-skills/
     ...
 ```
 
-复制技能时保留完整文件夹。`nature-polishing` 已内置所需 `nature-shared` 参考，不需要额外安装第 15 个技能。
+复制技能时保留完整文件夹。`nature-polishing` 已内置所需 `nature-shared` 参考，不需要额外安装共享参考技能。
 
 Windows 安装器与文件结构已本地测试；macOS/Linux 尚未真机验证。WPS/Illustrator 自动操作不承诺在三平台通用，详见兼容性表。不要把示例图或示例数值当成自己的实验结果。

@@ -1,5 +1,5 @@
 {
-  "version": "V2",
+  "version": "V3",
   "modules": {
     "literature": "文献检索与证据核查",
     "analysis": "实验数据分析",
@@ -115,6 +115,15 @@
       "purpose": "既有PPT模板与大纲 → WPS演示稿、渲染与版式检查",
       "platform_note": "完整流程依赖 Windows WPS 演示与 COM/PowerShell。macOS/Linux 可使用 Python 的 PPTX 检查工具，但不支持所附 WPS 自动渲染链；需要另行适配桌面导出。",
       "source_version": "入口未声明统一版本"
+    },
+    {
+      "id": "S026",
+      "name": "artifact-template-director-academic-lecture",
+      "title": "主任专属学术讲课PPT",
+      "module": "writing",
+      "purpose": "ChatGPT思路＋Codex文献调研＋内置通用模板 → 按授权交付审核HTML、可编辑PPT和讲稿",
+      "platform_note": "完整43页模板已内置；需要客户端PPT编辑/原生渲染、文献检索及PDF提图能力。Windows资源与安装验证通过，macOS/Linux未真机验证；字体和演示软件未打包。",
+      "source_version": "Version V2（SKILL.md）"
     },
     {
       "id": "S010",

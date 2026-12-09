@@ -18,6 +18,7 @@
 | template-to-wps-pptx | 完整流程依赖 Windows WPS 演示与 COM/PowerShell。macOS/Linux 可使用 Python 的 PPTX 检查工具，但不支持所附 WPS 自动渲染链；需要另行适配桌面导出。 |
 | general-research-project-structure | 新增 scripts/project_structure.py 为 Python 标准库跨平台初始化/检查工具；原 PowerShell 脚本保留给 Windows。初始化只新增缺失的 Input、Output 和进度文件，不移动原始数据。 |
 | temporary-multifunction-workspace | 流程与文件组织可移植。Python/R、绘图、PDF、LaTeX、联网检索等依赖按实际任务配置；客户端须支持读取本地技能及相应工具。安装器不自动安装这些依赖。 |
+| artifact-template-director-academic-lecture | 完整43页模板已内置；需要客户端PPT编辑/原生渲染、文献检索及PDF提图能力。Windows资源与安装验证通过，macOS/Linux未真机验证；字体和演示软件未打包。 |
 
 ## 运行依赖按任务准备
 

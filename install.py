@@ -93,12 +93,12 @@ def install(names, dest, update=False, dry_run=False):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--list', action='store_true', help='List the 14 available skills; no file changes.')
+    parser.add_argument('--list', action='store_true', help='List available skills; no file changes.')
     parser.add_argument('--client', choices=['codex','claude-code','codex-legacy'])
     parser.add_argument('--dest', help='Explicit skill directory for other compatible clients; overrides --client.')
     parser.add_argument('--skill', action='append', default=[], help='Skill folder name; repeat to select several.')
     parser.add_argument('--module', action='append', default=[], help='literature, analysis, figures, writing, projects')
-    parser.add_argument('--all', action='store_true', help='Explicitly select all 14.')
+    parser.add_argument('--all', action='store_true', help='Explicitly select all skills in the catalog.')
     parser.add_argument('--dry-run', action='store_true', help='Validate and display target without writing.')
     parser.add_argument('--update', action='store_true', help='Move previous skills to a new V-numbered backup first.')
     args = parser.parse_args(argv)

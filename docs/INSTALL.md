@@ -31,7 +31,7 @@ py -3 install.py --client codex --skill literature-review --dry-run
 py -3 install.py --client codex --skill literature-review
 py -3 install.py --client codex --skill qpcr-analysis --skill western-blot-analysis
 
-# 按功能模块安装；或明确选择全部 14 个
+# 按功能模块安装；或明确选择全部 15 个
 py -3 install.py --client codex --module literature
 py -3 install.py --client codex --all
 
@@ -76,3 +76,7 @@ py -3 install.py --client codex --skill literature-review --update
 “已安装”只表示技能文件放到了目标目录；第三方 API、桌面软件及科学分析流程仍须单独验证。参阅每个包的 `PORTABILITY.md`。
 
 安装目录依据官方说明核查于 2026-12-03：[Codex 本地技能](https://learn.chatgpt.com/docs/build-skills)、[Claude Code 技能](https://code.claude.com/docs/en/skills)。客户端后续更新时以其官方说明为准。
+
+## 主任专属讲课PPT
+
+见[专用使用说明](DIRECTOR_ACADEMIC_LECTURE.md)。可下载完整仓库后用现有安装器选择`artifact-template-director-academic-lecture`，或从Version V3发布下载其单技能ZIP，手动复制完整文件夹。模板、预览和规则必须一起保留。
